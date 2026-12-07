@@ -2,6 +2,10 @@
 
 # Laravel Go Hunter
 
+[![Release](https://img.shields.io/github/v/release/jeffersongoncalves/laravel-go-hunter?style=flat-square)](https://github.com/jeffersongoncalves/laravel-go-hunter/releases)
+[![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-go-hunter/tests.yml?branch=main&label=tests&style=flat-square)](https://github.com/jeffersongoncalves/laravel-go-hunter/actions/workflows/tests.yml)
+[![License](https://img.shields.io/github/license/jeffersongoncalves/laravel-go-hunter?style=flat-square)](LICENSE.md)
+
 [Hunter.io](https://hunter.io/api-documentation/v2) API v2 client for [Laravel for Go](https://go.laravel.com): domain search, email finder and verifier, email count, account, leads, leads lists and campaigns.
 
 Go port of [jeffersongoncalves/laravel-hunter](https://github.com/jeffersongoncalves/laravel-hunter).
